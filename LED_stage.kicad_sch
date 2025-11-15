@@ -1086,7 +1086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0be6c11a-0536-4527-b2bb-59b1886a363b")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR04"
 			(at 129.54 123.19 0)
 			(effects
 				(font
@@ -1136,23 +1136,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "#PWR07")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "#PWR08")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "#PWR09")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
 					(reference "#PWR06")
 					(unit 1)
 				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
+					(reference "#PWR04")
+					(unit 1)
+				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "#PWR0101")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -1248,7 +1248,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7af0f8ae-3b30-4c37-b42b-77547e0abfd4")
-		(property "Reference" "C5"
+		(property "Reference" "C1"
 			(at 146.05 107.0609 0)
 			(effects
 				(font
@@ -1302,23 +1302,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "C7")
+					(reference "C3")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "C8")
+					(reference "C4")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "C9")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
 					(reference "C5")
 					(unit 1)
 				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
+					(reference "C1")
+					(unit 1)
+				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "C6")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -1333,7 +1333,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "83a75271-5a25-4e4b-847f-f8072c975ceb")
-		(property "Reference" "D5"
+		(property "Reference" "D1"
 			(at 116.84 98.298 0)
 			(effects
 				(font
@@ -1394,23 +1394,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "D7")
+					(reference "D3")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "D8")
+					(reference "D4")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "D9")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
 					(reference "D5")
 					(unit 1)
 				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
+					(reference "D1")
+					(unit 1)
+				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "D6")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -1425,7 +1425,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a2dca841-c16e-48c2-9554-5534721787a6")
-		(property "Reference" "R10"
+		(property "Reference" "R1"
 			(at 122.682 104.394 0)
 			(effects
 				(font
@@ -1478,23 +1478,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "R13")
+					(reference "R3")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "R15")
+					(reference "R4")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "R17")
+					(reference "R5")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
-					(reference "R10")
+					(reference "R1")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "R11")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -1509,7 +1509,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f461b000-af64-4191-b4fd-58a5ccb7ffb8")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 130.302 95.504 0)
 			(effects
 				(font
@@ -1562,23 +1562,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "R14")
+					(reference "R8")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "R16")
+					(reference "R9")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "R18")
+					(reference "R10")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "R12")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -1594,7 +1594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fedb0f5e-0d88-423f-b902-660e268f8d9d")
-		(property "Reference" "Q5"
+		(property "Reference" "Q1"
 			(at 132.08 107.9499 0)
 			(effects
 				(font
@@ -1678,23 +1678,23 @@
 		(instances
 			(project "anal0g_flow3r_v01"
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/0c2d4685-95d7-4257-84a5-2ab384d90e67"
-					(reference "Q7")
+					(reference "Q3")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/36cf5b25-f9f6-4c20-b275-449b1201a80b"
-					(reference "Q8")
+					(reference "Q4")
 					(unit 1)
 				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/5ebd5fa8-8051-4a53-8e2d-e66c48e2d31c"
-					(reference "Q9")
-					(unit 1)
-				)
-				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
 					(reference "Q5")
 					(unit 1)
 				)
+				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/b57c94de-628e-4127-93eb-0a273472cf45"
+					(reference "Q1")
+					(unit 1)
+				)
 				(path "/30789245-79a6-456b-b9b8-063f4ce2ce2b/bf4ed2a7-9563-48f2-a6b8-6a17743eae59"
-					(reference "Q6")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
