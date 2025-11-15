@@ -1,0 +1,33 @@
+# anal0g flow3r
+
+a simple analog 5 stage ring oscillator in the form of a flower with 5 petals. each LED will slowly light up in amber, turn off again slowly and pass the light to the next petal.
+
+a beginner's soldering kit.
+
+## Parts List
+
+| quantity | symbol | description                   | notes               |
+|----------|--------|-------------------------------|---------------------|
+|    5     | R1-R5  | 470 Ohm resistor              | yellow purple brown, find the YPB marking on PCB |
+|    5     | R6-R10 | 3.3 kOhm resistor             | orange orange red, find the OOR marking on PCB |
+|    5     | Q1-Q5  | BC547B NPN transistor         | mind the polarity! find the flat side on the part and PCB print |
+|    5     | C1-C5  | 470uF capacitor               | mind the polarity! part's white stripe on white half circle on PCB |
+|    5     | D1-D5  | amber LED                     | mind the polarity! find the flat side on the part and PCB print |
+|    1     | SW1    | slide switch                  |                     |
+|    1     | BT1    | battery holder                | mind the orientation! |
+|    1     |   -    | CR2032 battery                |                     |
+|          |        |                               |                     |
+
+
+## Assembly
+
+TBD
+
+TL;DR: assemble the PCB by going through the **Parts List** top to bottom.
+
+## License
+
+licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal**
+
+see [LICENSE.txt](LICENSE.txt) for details.
+
