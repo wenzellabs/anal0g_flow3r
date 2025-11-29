@@ -1,6 +1,6 @@
 # anal0g flow3r
 
-<img src="pic/first_anal0g_flow3r_12s.gif">
+<img src="pic/anal0g_flow3r_anim.gif">
 
 <a href="pic/anal0g_flow3r_front.png"><img src="pic/anal0g_flow3r_front.png" width=523px alt="anal0g flow3r front"></a> <a href="pic/anal0g_flow3r_back.png"><img src="pic/anal0g_flow3r_back.png" width=523px alt="anal0g flow3r back"></a>
 
