@@ -4,7 +4,9 @@
 
 <a href="pic/anal0g_flow3r_front.png"><img src="pic/anal0g_flow3r_front.png" width=523px alt="anal0g flow3r front"></a> <a href="pic/anal0g_flow3r_back.png"><img src="pic/anal0g_flow3r_back.png" width=523px alt="anal0g flow3r back"></a>
 
-a simple analog 5 stage ring oscillator in the form of a flower with 5 petals. each LED will slowly light up in amber, turn off again slowly and pass the light to the next petal.
+in the first place, the anal0g flow3r is a tribute to it's big ancestor [the 2023 CCC camp badge "flow3r"](https://flow3r.garden/) ([social media on mastodon](https://chaos.social/@flow3rbadge)).
+
+the anal0g flow3r is a much simpler analog 5 stage ring oscillator in the form of a flower with 5 petals. each LED will slowly light up in amber, turn off again slowly and pass the light to the next petal.
 
 a beginner's soldering kit.
 
