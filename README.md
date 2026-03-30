@@ -1,5 +1,7 @@
 # anal0g flow3r
 
+[buy the anal0g_flow3r in my Lextronuz store](https://lectronz.com/products/anal0g-flow3r)
+
 <img src="pic/anal0g_flow3r_anim.gif">
 
 <a href="pic/anal0g_flow3r_front.png"><img src="pic/anal0g_flow3r_front.png" width=523px alt="anal0g flow3r front"></a> <a href="pic/anal0g_flow3r_back.png"><img src="pic/anal0g_flow3r_back.png" width=523px alt="anal0g flow3r back"></a>
@@ -40,3 +42,6 @@ licensed under the **CERN Open Hardware Licence Version 2 - Strongly Reciprocal*
 
 see [LICENSE.txt](LICENSE.txt) for details.
 
+## Availability
+
+[buy the anal0g_flow3r in my Lextronuz store](https://lectronz.com/products/anal0g-flow3r)
