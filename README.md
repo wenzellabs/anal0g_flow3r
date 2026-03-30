@@ -1,6 +1,6 @@
 # anal0g flow3r
 
-[buy the anal0g_flow3r in my Lextronuz store](https://lectronz.com/products/anal0g-flow3r)
+[buy the anal0g_flow3r in my Lectronz store](https://lectronz.com/products/anal0g-flow3r)
 
 <img src="pic/anal0g_flow3r_anim.gif">
 
@@ -44,4 +44,4 @@ see [LICENSE.txt](LICENSE.txt) for details.
 
 ## Availability
 
-[buy the anal0g_flow3r in my Lextronuz store](https://lectronz.com/products/anal0g-flow3r)
+[buy the anal0g_flow3r in my Lectronz store](https://lectronz.com/products/anal0g-flow3r)
